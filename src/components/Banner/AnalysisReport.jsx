@@ -1,4 +1,17 @@
-    <svg className={sr.svg} viewBox="0 0 112 112" aria-hidden="true">
+const analysisIcons = {
+  keywords: Target,
+  impact: BarChart3,
+  format: ClipboardCheck,
+};
+
+const ScoreRing = ({ score }) => {
+  const radius = 46;
+  const circumference = 2 * Math.PI * radius;
+  const offset = circumference - (score / 100) * circumference;
+
+  return (
+    <div className={sr.wrap}>
+      <svg className={sr.svg} viewBox="0 0 112 112" aria-hidden="true">
         <circle
           cx="56"
           cy="56"
@@ -26,3 +39,13 @@
           </linearGradient>
         </defs>
       </svg>
+      <div
+        className={sr.textWrap}
+        aria-label={`ATS score: ${score} out of 100`}
+      >
+        <span className={sr.scoreText}>{score}</span>
+        <span className={sr.scoreSub}>out of 100</span>
+      </div>
+    </div>
+  );
+};
