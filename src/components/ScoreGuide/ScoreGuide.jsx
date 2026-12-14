@@ -71,6 +71,72 @@ const scoreMetrics = [
     return () => observer.disconnect();
   }, []);
 
+
+        {scoreMoments.map((moment, index) => {
+              const Icon = moment.icon;
+              const isActive = activeStep === index;
+
+              return (
+                <article
+                  key={moment.number}
+                  ref={(element) => {
+                    stepRefs.current[index] = element;
+                  }}
+                  data-step-index={index}
+                  className={`${s.card} ${isActive ? s.cardActive : ""}`}
+                >
+                  <span
+                    className={`${s.node} ${isActive ? s.nodeActive : ""}`}
+                    aria-hidden="true"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setActiveStep(index)}
+                    className={s.stepButton}
+                    aria-current={isActive ? "step" : undefined}
+                    aria-label={`Show step ${moment.number}: ${moment.eyebrow}`}
+                  >
+                    <div className={s.stepHeader}>
+                      <div className={s.stepHeaderLeft}>
+                        <span
+                          className={`${s.stepIcon} ${
+                            isActive ? s.stepIconActive : s.stepIconInactive
+                          }`}
+                        >
+                          <Icon size={18} />
+                        </span>
+                        <div>
+                          <p className={s.stepEyebrow}>{moment.eyebrow}</p>
+                          <p className={s.stepNumber}>Step {moment.number}</p>
+                        </div>
+                      </div>
+                      <span
+                        className={`${s.stepTag} ${
+                          isActive ? s.stepTagActive : s.stepTagInactive
+                        }`}
+                      >
+                        {moment.tag}
+                      </span>
+                    </div>
+
+                    <h4 className={s.stepTitle}>{moment.title}</h4>
+                    <p className={s.stepCopy}>{moment.copy}</p>
+
+                    <div className={s.stepFooter}>
+                      <span className={s.stepExplore}>
+                        Explore this signal <ArrowUpRight size={14} />
+                      </span>
+                      {isActive && (
+                        <span className={s.stepInFocus}>
+                          <Check size={13} strokeWidth={3} /> Now in focus
+                        </span>
+                      )}
+                    </div>
+                  </button>
+                </article>
+              );
+            })}
+
           
             {[
               [
