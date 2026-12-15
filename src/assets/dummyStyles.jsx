@@ -118,20 +118,20 @@ export const brandStyles = {
 
 export const footerStyles = {
   footer: "mt-24 border-t border-[#e9e6f1] bg-[#201d46] text-white",
-  innerContainer: "mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:px-10",
+  innerContainer: "mx-auto max-w-7xl px-4 py-12 sm:px-8 lg:px-10",
 
   ctaCard:
-    "footer-cta relative overflow-hidden rounded-[25px] border border-white/10 bg-[linear-gradient(120deg,#302b67,#242052)] p-6 sm:p-8",
+    "footer-cta relative overflow-hidden rounded-[20px] border border-white/10 bg-[linear-gradient(120deg,#302b67,#242052)] p-5 sm:rounded-[25px] sm:p-8",
   ctaGlow:
     "footer-glow pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#8a7df5] opacity-30 blur-3xl",
   ctaContent:
     "relative flex flex-col justify-between gap-5 sm:flex-row sm:items-center",
 
   ctaEyebrow:
-    "inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#c9c3fb]",
-  ctaTitle: "mt-3 max-w-lg text-2xl font-extrabold tracking-[-0.055em]",
+    "inline-flex max-w-full flex-wrap items-center gap-2 text-[10px] font-extrabold uppercase leading-5 tracking-[0.1em] text-[#c9c3fb] sm:text-[11px] sm:leading-normal sm:tracking-[0.14em]",
+  ctaTitle: "mt-3 max-w-lg text-xl font-extrabold tracking-[-0.055em] sm:text-2xl",
   ctaButton:
-    "inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-white px-4 py-3 text-xs font-extrabold text-[#373052] transition-transform hover:-translate-y-0.5",
+    "inline-flex shrink-0 self-start items-center justify-center gap-2 rounded-xl bg-white px-4 py-3 text-xs font-extrabold text-[#373052] transition-transform hover:-translate-y-0.5 sm:self-auto",
 
   midSection:
     "mt-12 flex flex-col gap-8 border-b border-white/10 pb-10 md:flex-row md:items-start md:justify-between",
@@ -146,7 +146,7 @@ export const footerStyles = {
 
 export const navbarStyles = {
   header:
-    "relative z-30 mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8 lg:px-10",
+    "relative z-30 mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-5 sm:px-8 lg:px-10",
 
   desktopNav:
     "hidden items-center gap-8 text-sm font-semibold text-[#5c5b74] md:flex",
@@ -160,13 +160,13 @@ export const navbarStyles = {
     "grid h-10 w-10 place-items-center rounded-xl border border-[#e5e3f3] text-[#24233e] md:hidden",
 
   mobileMenu:
-    "absolute right-5 top-18 w-56 rounded-2xl border border-[#e6e4f1] bg-white p-2 shadow-xl md:hidden",
+    "absolute right-4 top-18 w-56 max-w-[calc(100vw-2rem)] rounded-2xl border border-[#e6e4f1] bg-white p-2 shadow-xl md:hidden",
   mobileMenuItem:
     "block w-full rounded-xl px-3 py-3 text-left text-sm font-semibold text-[#5c5b74] hover:bg-[#f5f3ff]",
 };
 
 export const scoreGuideStyles = {
-  section: "score-story mx-auto mt-24 max-w-7xl px-5 sm:px-8 lg:px-10",
+  section: "score-story mx-auto mt-24 max-w-7xl px-4 sm:px-8 lg:px-10",
   introWrap: "mx-auto max-w-3xl text-center",
   badge:
     "inline-flex items-center gap-2 rounded-full border border-[#e3defc] bg-[#f7f5ff] px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#675bd5]",
@@ -181,19 +181,20 @@ export const scoreGuideStyles = {
 
   consoleWrap: "score-console-wrap lg:sticky lg:top-7",
   console:
-    "score-console relative overflow-hidden rounded-[30px] border border-[#312d69] p-5 text-white shadow-[0_28px_70px_rgba(35,30,80,0.24)] sm:p-7",
+    "score-console relative overflow-hidden rounded-[24px] border border-[#312d69] p-4 text-white shadow-[0_28px_70px_rgba(35,30,80,0.24)] sm:rounded-[30px] sm:p-7",
   consoleGrid: "score-console-grid pointer-events-none absolute inset-0",
   consoleGlow:
     "score-console-glow pointer-events-none absolute -right-20 top-0 h-56 w-56 rounded-full bg-[#8a7df5] blur-3xl",
   consoleGlowAlt:
     "score-console-glow score-console-glow-alt pointer-events-none absolute -bottom-20 -left-16 h-48 w-48 rounded-full bg-[#62d5ad] blur-3xl",
 
-  consoleHeader: "relative flex items-center justify-between gap-4",
+  consoleHeader:
+    "relative flex flex-wrap items-center justify-between gap-3 [&>div]:min-w-0 sm:gap-4",
   consoleEyebrow:
     "text-[10px] font-extrabold uppercase tracking-[0.15em] text-[#bab3ec]",
-  consoleFilename: "mt-1 text-xs font-semibold text-[#e2dfff]",
+  consoleFilename: "mt-1 truncate text-xs font-semibold text-[#e2dfff]",
   consoleStatusBadge:
-    "inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.07] px-2.5 py-1.5 text-[10px] font-bold text-[#d9d5fa]",
+    "inline-flex shrink-0 items-center gap-2 rounded-full border border-white/10 bg-white/[0.07] px-2.5 py-1.5 text-[10px] font-bold text-[#d9d5fa]",
   consoleStatusDot: "score-status-dot h-1.5 w-1.5 rounded-full bg-[#79e5ac]",
 
   consoleData: "score-console-data relative",
@@ -232,7 +233,8 @@ export const scoreGuideStyles = {
   scrollHintIcon: "text-[#91e5b5]",
 
   storyCol: "relative pb-1",
-  storyHeader: "mb-6 flex items-end justify-between gap-5 sm:mb-8",
+  storyHeader:
+    "mb-6 flex flex-col items-start justify-between gap-3 sm:mb-8 sm:flex-row sm:items-end sm:gap-5",
   storyEyebrow:
     "text-[10px] font-extrabold uppercase tracking-[0.15em] text-[#786bd7]",
   storyTitle:
@@ -240,7 +242,7 @@ export const scoreGuideStyles = {
   storyBadge:
     "hidden shrink-0 rounded-full bg-[#ece9ff] px-3 py-1.5 text-[10px] font-extrabold text-[#6659d5] sm:block",
 
-  timeline: "score-timeline relative space-y-5 pl-7 sm:space-y-7 sm:pl-9",
+  timeline: "score-timeline relative space-y-5 pl-6 sm:space-y-7 sm:pl-9",
   timelineLine:
     "score-timeline-line pointer-events-none absolute bottom-8 left-[11px] top-8 w-px bg-[#ded9ee] sm:left-[15px]",
   timelineProgress:
@@ -248,13 +250,14 @@ export const scoreGuideStyles = {
 
   card: "score-story-card relative",
   cardActive: "is-active",
-  node: "score-timeline-node absolute -left-7 top-7 grid h-5.5 w-[22px] place-items-center rounded-full border-4 border-[#fcfbff] sm:-left-9",
+  node: "score-timeline-node absolute -left-6 top-7 grid h-5.5 w-[22px] place-items-center rounded-full border-4 border-[#fcfbff] sm:-left-9",
   nodeActive: "is-active",
 
   stepButton:
-    "group w-full rounded-[25px] border border-[#e5e1f0] bg-white p-5 text-left shadow-[0_12px_32px_rgba(47,41,91,0.06)] transition-[transform,border-color,box-shadow] duration-500 hover:-translate-y-0.5 hover:border-[#cfc8f6] sm:p-6",
-  stepHeader: "flex items-start justify-between gap-5",
-  stepHeaderLeft: "flex items-center gap-3",
+    "group w-full rounded-[22px] border border-[#e5e1f0] bg-white p-4 text-left shadow-[0_12px_32px_rgba(47,41,91,0.06)] transition-[transform,border-color,box-shadow] duration-500 hover:-translate-y-0.5 hover:border-[#cfc8f6] sm:rounded-[25px] sm:p-6",
+  stepHeader:
+    "flex flex-col items-start justify-between gap-3 sm:flex-row sm:gap-5",
+  stepHeaderLeft: "flex min-w-0 items-center gap-3",
   stepIcon:
     "grid h-10 w-10 place-items-center rounded-xl transition-colors duration-500",
   stepIconActive:
@@ -264,11 +267,11 @@ export const scoreGuideStyles = {
     "text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#7d72d5]",
   stepNumber: "mt-1 text-xs font-bold text-[#858096]",
   stepTag:
-    "rounded-full px-2.5 py-1 text-[10px] font-extrabold transition-colors duration-500",
+    "max-w-full self-start rounded-full px-2.5 py-1 text-left text-[10px] font-extrabold transition-colors duration-500 sm:self-auto",
   stepTagActive: "bg-[#edfaf4] text-[#398365]",
   stepTagInactive: "bg-[#f6f4fb] text-[#8a859a]",
   stepTitle:
-    "mt-6 max-w-lg text-xl font-extrabold leading-[1.15] tracking-[-0.055em] text-[#302b4d] sm:text-2xl",
+    "mt-5 max-w-lg text-lg font-extrabold leading-[1.15] tracking-[-0.055em] text-[#302b4d] sm:mt-6 sm:text-2xl",
   stepCopy: "mt-3 max-w-xl text-sm leading-6 text-[#777287]",
   stepFooter:
     "mt-5 flex flex-wrap items-center gap-3 border-t border-[#eeebf5] pt-4",
@@ -317,36 +320,39 @@ export const analysisReportStyles = {
 
   // Root
   section: "report-enter mx-auto mt-14 max-w-6xl scroll-mt-5",
-  headerRow: "mb-6 flex flex-wrap items-end justify-between gap-4",
+  headerRow:
+    "mb-6 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-end sm:justify-between sm:gap-4",
   headerEyebrow:
     "text-xs font-extrabold uppercase tracking-[0.14em] text-[#7469d2]",
-  headerTitle: "mt-1 text-3xl font-extrabold tracking-[-0.06em] text-[#23213e]",
+  headerTitle:
+    "mt-1 max-w-[18rem] text-2xl font-extrabold tracking-[-0.06em] text-[#23213e] sm:max-w-none sm:text-3xl",
   roleBadge:
-    "inline-flex items-center gap-1.5 rounded-full border border-[#e4e0f6] bg-white px-3 py-1.5 text-xs font-bold text-[#706b83]",
+    "inline-flex max-w-full self-start items-center gap-1.5 break-words whitespace-normal rounded-full border border-[#e4e0f6] bg-white px-3 py-1.5 text-xs font-bold text-[#706b83]",
   roleBadgeIcon: "text-[#7164e6]",
 
   // Top row
   topGrid: "grid gap-5 lg:grid-cols-[0.86fr_1.14fr]",
 
-  healthCard: "rounded-[25px] bg-[#24204f] p-6 text-white sm:p-7",
+  healthCard: "rounded-[22px] bg-[#24204f] p-5 text-white sm:rounded-[25px] sm:p-7",
   healthHeader: "flex items-center gap-2 text-sm font-bold text-[#cbc7f2]",
   healthBody: "mt-6 flex flex-col gap-4 sm:flex-row sm:items-center",
-  healthContent: "min-w-0 flex-1",
+  healthContent: "min-w-0 w-full sm:flex-1",
   healthTitle: "text-lg font-extrabold",
   healthDesc:
     "mt-1 whitespace-pre-wrap break-words text-sm leading-5 text-[#bdb9dd]",
   healthBadge:
-    "mt-3 inline-flex items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-bold text-[#d2cef2]",
+    "mt-3 inline-flex max-w-full flex-wrap items-center gap-1.5 rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-bold text-[#d2cef2]",
   healthBadgeIcon: "text-[#85e5ad]",
   statsRow: "mt-8 grid grid-cols-2 gap-3 border-t border-white/10 pt-5",
   statValue: "text-xl font-extrabold",
   statLabel: "mt-0.5 text-[10px] font-bold capitalize text-[#aaa6ce]",
 
   // Score breakdown
-  breakdownCard: "rounded-[25px] border border-[#e6e3f0] bg-white p-6 sm:p-7",
-  breakdownHeader: "flex items-center justify-between",
+  breakdownCard:
+    "rounded-[22px] border border-[#e6e3f0] bg-white p-5 sm:rounded-[25px] sm:p-7",
+  breakdownHeader: "flex items-center justify-between gap-4 [&>div]:min-w-0",
   breakdownTitle: "text-sm font-extrabold text-[#302d4e]",
-  breakdownSub: "mt-1 text-xs text-[#88849a]",
+  breakdownSub: "mt-1 break-words text-xs text-[#88849a]",
   breakdownIcon: "text-[#7568e8]",
   metricsGrid: "mt-6 grid gap-4 sm:grid-cols-2",
   metricCard: "metric-card",
@@ -361,13 +367,15 @@ export const analysisReportStyles = {
   midGrid: "mt-5 grid gap-5 lg:grid-cols-[1.08fr_0.92fr]",
 
   roleCard:
-    "overflow-hidden rounded-[25px] border border-[#dedaf4] bg-white p-6 sm:p-7",
-  roleHeader: "flex items-start justify-between gap-4",
+    "overflow-hidden rounded-[22px] border border-[#dedaf4] bg-white p-5 sm:rounded-[25px] sm:p-7",
+  roleHeader: "flex flex-wrap items-start justify-between gap-3 sm:gap-4",
   mutedSub: "mt-1 text-xs text-[#88849a]",
   roleAutoBadge:
-    "rounded-full bg-[#eeebff] px-2.5 py-1 text-[10px] font-extrabold text-[#6256d5]",
-  roleMatchRow: "mt-6 flex items-end justify-between gap-4",
-  roleName: "text-xl font-extrabold tracking-[-0.04em] text-[#33304f]",
+    "max-w-full rounded-full bg-[#eeebff] px-2.5 py-1 text-[10px] font-extrabold text-[#6256d5]",
+  roleMatchRow:
+    "mt-6 flex flex-col items-start justify-between gap-2 sm:flex-row sm:items-end sm:gap-4",
+  roleName:
+    "break-words text-xl font-extrabold tracking-[-0.04em] text-[#33304f]",
   roleHint: "mt-1 text-xs font-semibold text-[#817c96]",
   roleConfidence: "text-2xl font-extrabold tracking-[-0.06em] text-[#6b5de0]",
   roleTrack: "mt-3 h-2.5 overflow-hidden rounded-full bg-[#efedf7]",
@@ -378,14 +386,14 @@ export const analysisReportStyles = {
   roleFallback:
     "mt-6 rounded-xl bg-[#fff9ed] p-4 text-xs leading-5 text-[#89651a]",
 
-  careerCard: "rounded-[25px] bg-[#f4f2ff] p-6 sm:p-7",
+  careerCard: "rounded-[22px] bg-[#f4f2ff] p-5 sm:rounded-[25px] sm:p-7",
   careerHeader: "flex items-center gap-2",
   careerIcon: "text-[#6e61dc]",
   careerTitle: "text-sm font-extrabold text-[#302d4e]",
   careerSub: "mt-0.5 text-xs text-[#88849a]",
   altList: "mt-5 space-y-3",
-  altHeader: "mb-1.5 flex items-center justify-between text-[11px] font-bold",
-  altName: "text-[#56516f]",
+  altHeader: "mb-1.5 flex items-center justify-between gap-3 text-[11px] font-bold",
+  altName: "min-w-0 break-words text-[#56516f]",
   altHint: "text-[#827d9a]",
   altTrack: "h-1.5 overflow-hidden rounded-full bg-white",
   altFill: "metric-fill h-full rounded-full bg-[#b8b0f2]",
@@ -393,31 +401,33 @@ export const analysisReportStyles = {
 
   // Bottom row
   bottomGrid: "mt-5 grid gap-5 lg:grid-cols-2",
-  issuesCard: "rounded-[25px] border border-[#e6e3f0] bg-white p-6 sm:p-7",
+  issuesCard:
+    "rounded-[22px] border border-[#e6e3f0] bg-white p-5 sm:rounded-[25px] sm:p-7",
   issuesHeader: "flex items-center gap-2",
   issuesIcon: "text-[#d76c5c]",
   cardTitle: "text-base font-extrabold text-[#312f4c]",
   cardSub: "mt-0.5 text-xs text-[#88849a]",
   issuesList: "mt-5 space-y-3",
   issueCardBase: "rounded-xl border p-3.5",
-  issueHeader: "flex items-center justify-between gap-3",
+  issueHeader: "flex flex-wrap items-center justify-between gap-2 sm:gap-3",
   issueArea: "text-[9px] font-extrabold uppercase tracking-widest opacity-75",
   issueSeverity:
-    "shrink-0 rounded-full bg-white/70 px-2 py-0.5 text-[10px] font-extrabold",
+    "shrink-0 self-start rounded-full bg-white/70 px-2 py-0.5 text-[10px] font-extrabold",
   issueTitle: "mt-2 text-xs font-extrabold",
   issueDetail: "mt-1.5 text-xs leading-5 text-[#666174]",
 
-  recCard: "rounded-[25px] border border-[#e6e3f0] bg-white p-6 sm:p-7",
+  recCard:
+    "rounded-[22px] border border-[#e6e3f0] bg-white p-5 sm:rounded-[25px] sm:p-7",
   recHeader: "flex items-center gap-2",
   recIcon: "text-[#7365e9]",
   recList: "mt-5 space-y-4",
-  recItem: "flex gap-3",
+  recItem: "flex min-w-0 gap-3 [&>div]:min-w-0",
   recIconWrap:
     "grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[#f0edff] text-[#685add]",
   recPriorityBase:
     "inline-block rounded-full px-2 py-0.5 text-[10px] font-extrabold",
-  recTitle: "mt-1.5 text-xs font-extrabold text-[#45415d]",
-  recDesc: "mt-1 text-xs leading-5 text-[#777389]",
+  recTitle: "mt-1.5 break-words text-xs font-extrabold text-[#45415d]",
+  recDesc: "mt-1 break-words text-xs leading-5 text-[#777389]",
 
   // Hidden keyword blocks
   hiddenBlock: "hidden",
@@ -447,7 +457,7 @@ export const analysisReportStyles = {
 
 export const bannerStyles = {
   main: "overflow-hidden pb-20 pt-5 sm:pb-24",
-  section: "relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10",
+  section: "relative mx-auto max-w-7xl px-4 sm:px-8 lg:px-10",
 
   orbOne:
     "hero-orb pointer-events-none absolute left-[3%] top-2 h-56 w-56 rounded-full bg-[#e9e5ff] blur-3xl",
@@ -456,7 +466,7 @@ export const bannerStyles = {
 
   heroWrap: "relative mx-auto max-w-3xl text-center",
   heroBadge:
-    "hero-badge mb-5 inline-flex items-center gap-2 rounded-full border border-[#e5e1ff] bg-[#f7f5ff] px-3 py-1.5 text-xs font-extrabold text-[#6254d9]",
+    "hero-badge mb-5 inline-flex max-w-full flex-wrap items-center justify-center gap-2 rounded-full border border-[#e5e1ff] bg-[#f7f5ff] px-3 py-1.5 text-xs font-extrabold text-[#6254d9]",
   heroTitle:
     "text-balance text-[2.65rem] font-extrabold leading-[1.06] tracking-[-0.065em] text-[#181733] sm:text-6xl",
   heroTitleAccent: "text-[#6b5ce7]",
@@ -479,9 +489,9 @@ export const bannerStyles = {
 export const resumeAnalyzerFormStyles = {
   // Shell
   shell:
-    "analysis-shell relative mx-auto mt-11 max-w-6xl overflow-hidden rounded-[28px] border border-white bg-white shadow-[0_28px_80px_rgba(44,39,93,0.13)]",
+    "analysis-shell relative mx-auto mt-11 max-w-6xl overflow-hidden rounded-[22px] border border-white bg-white shadow-[0_28px_80px_rgba(44,39,93,0.13)] sm:rounded-[28px]",
   grid: "grid lg:grid-cols-[1.05fr_0.95fr]",
-  mainCol: "p-6 sm:p-9",
+  mainCol: "p-5 sm:p-9",
 
   // Header
   headerRow: "mb-7 flex flex-wrap items-start justify-between gap-4",
@@ -495,7 +505,7 @@ export const resumeAnalyzerFormStyles = {
 
   // Uploaded file card
   fileCard:
-    "flex items-center gap-3 rounded-2xl border border-[#dcd8f0] bg-[#fbfaff] p-4",
+    "flex items-center gap-2.5 rounded-2xl border border-[#dcd8f0] bg-[#fbfaff] p-3 sm:gap-3 sm:p-4",
   fileIconWrap:
     "grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#eeeaff] text-[#6758df]",
   fileTextWrap: "min-w-0 flex-1 text-left",
@@ -526,15 +536,15 @@ export const resumeAnalyzerFormStyles = {
     "block text-xs font-extrabold uppercase tracking-[0.12em] text-[#807d9b]",
   automaticTag: "text-[10px] font-bold text-[#7770c9]",
   roleCard:
-    "rounded-2xl border border-[#dedaf4] bg-[linear-gradient(110deg,#fbfaff,#f5f3ff)] p-3.5",
-  roleRow: "flex items-center gap-3",
+    "rounded-2xl border border-[#dedaf4] bg-[linear-gradient(110deg,#fbfaff,#f5f3ff)] p-3 sm:p-3.5",
+  roleRow: "flex flex-wrap items-center gap-3",
   roleIconWrap:
     "grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#e9e5ff] text-[#6758df]",
-  roleTextWrap: "min-w-0 flex-1",
+  roleTextWrap: "min-w-0 flex-1 basis-36 sm:basis-auto",
   roleName: "truncate text-sm font-extrabold text-[#373353]",
-  roleSub: "mt-0.5 text-[11px] font-semibold text-[#7d7895]",
+  roleSub: "mt-0.5 break-words text-[11px] font-semibold text-[#7d7895]",
   autoMatchedBadge:
-    "rounded-lg bg-white px-2.5 py-2 text-[11px] font-extrabold text-[#6255d5] shadow-sm",
+    "max-w-full rounded-lg bg-white px-2.5 py-2 text-[11px] font-extrabold text-[#6255d5] shadow-sm",
   evidenceRow: "mt-3 flex flex-wrap gap-1.5",
   evidenceChip:
     "rounded-md bg-white px-2 py-1 text-[10px] font-bold text-[#716c8b] shadow-sm",
@@ -552,7 +562,7 @@ export const resumeAnalyzerFormStyles = {
     "mt-6 flex w-full items-center justify-center gap-2 rounded-full bg-[#6b5ce7] px-5 py-3.5 text-sm font-extrabold text-white shadow-[0_10px_20px_rgba(107,92,231,0.25)] transition-all hover:-translate-y-0.5 hover:bg-[#5d4fda] disabled:cursor-not-allowed disabled:bg-[#c9c4eb] disabled:shadow-none",
 
   // Right aside
-  aside: "relative overflow-hidden bg-[#23204c] p-6 text-white sm:p-9",
+  aside: "relative overflow-hidden bg-[#23204c] p-5 text-white sm:p-9",
   asideOrb:
     "absolute -right-20 -top-20 h-52 w-52 rounded-full bg-[#887bf4] opacity-20 blur-2xl",
   asideContent: "relative",
